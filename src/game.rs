@@ -1,6 +1,5 @@
 use crate::board::*;
 use crate::rules;
-
 impl GameState {
     pub fn new() -> Self {
         Self {
