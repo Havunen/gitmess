@@ -1,23 +1,6 @@
 use crate::board::*;
 use crate::rules;
 
-// EDITED 321123132
-#[derive(Clone, Debug)]
-pub enum GamePhase {
-    SelectPiece,
-    PieceSelected {
-        selected: Pos,
-        legal_targets: Vec<Move>,
-    },
-    PromotionChoice {
-        from: Pos,
-        to: Pos,
-    },
-    GameOver {
-        result: GameResult,
-    },
-}
-
 #[derive(Clone, Debug)]
 pub enum GameResult {
     Checkmate(Color), // the color that won
