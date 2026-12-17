@@ -54,7 +54,7 @@ impl Piece {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Pos {
-    pub file: i8, // 0=a, 7=h
+    pub file: i8, // 0=a, 7=h dsaadsads
     pub rank: i8, // 0=rank 1 (White's back rank), 7=rank 8
 }
 

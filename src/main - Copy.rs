@@ -8,7 +8,7 @@ use game::{GamePhase, GameResult, GameState};
 use macroquad::prelude::*;
 
 const SQUARE_SIZE: f32 = 90.0;
-const BOARD_SIZE: f32 = SQUARE_SIZE * 8.0;
+const BOARD_SIZE: f32 = SQUARE_SIZE * 8.0; // asd
 const STATUS_HEIGHT: f32 = 80.0;
 const WINDOW_WIDTH: f32 = BOARD_SIZE;
 const WINDOW_HEIGHT: f32 = BOARD_SIZE + STATUS_HEIGHT;
