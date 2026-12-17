@@ -1,19 +1,6 @@
 use crate::board::*;
 use crate::rules;
 
-#[derive(Clone, Debug)]
-pub enum GameResult {
-    Checkmate(Color), // the color that won
-    Stalemate,
-}
-
-#[derive(Clone, Debug)]
-pub struct GameState {
-    pub board: Board,
-    pub turn: Color,
-    pub phase: GamePhase,
-}
-
 impl GameState {
     pub fn new() -> Self {
         Self {
