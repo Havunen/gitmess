@@ -7,6 +7,8 @@ use board::Color as PieceColor;
 use game::{GamePhase, GameResult, GameState};
 use macroquad::prelude::*;
 
+
+// asd
 const SQUARE_SIZE: f32 = 90.0;
 const BOARD_SIZE: f32 = SQUARE_SIZE * 8.0;
 const STATUS_HEIGHT: f32 = 80.0;
