@@ -5,7 +5,7 @@ pub fn is_square_attacked(board: &Board, square: Pos, by_color: Color) -> bool {
     // Knight attacks
     let knight_offsets = [
         (-2, -1), (-2, 1), (-1, -2), (-1, 2),
-        (1, -2), (1, 2), (2, -1), (2, 1),
+        (1, -2), (1, 2), (2, -1), (2, 1), // asd
     ];
     for &(df, dr) in &knight_offsets {
         let p = square.offset(df, dr);
